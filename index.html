@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Suryanshu Wadhel — Backend Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a class="nav-logo" href="#hero">SW<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#education" class="mobile-link">Education</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-bg">
+      <canvas id="particles-canvas"></canvas>
+      <div class="grid-overlay"></div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">Backend Engineer</div>
+      <h1 class="hero-name reveal-up delay-1">
+        Suryanshu<br /><span class="gradient-text">Wadhel</span>
+      </h1>
+      <p class="hero-sub reveal-up delay-2" id="hero-sub-text"></p>
+      <div class="hero-tags reveal-up delay-3">
+        <span class="tag">Java</span>
+        <span class="tag">Spring Boot</span>
+        <span class="tag">Microservices</span>
+        <span class="tag">Apache Kafka</span>
+        <span class="tag">Azure</span>
+      </div>
+      <div class="hero-actions reveal-up delay-4">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-scroll reveal-up delay-5">
+        <div class="scroll-indicator">
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-code reveal-right delay-2">
+      <div class="code-window">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-filename">Engineer.java</span>
+        </div>
+        <pre class="code-body"><span class="c-keyword">public class</span> <span class="c-class">Engineer</span> {
+
+  <span class="c-keyword">private final</span> String name =
+    <span class="c-str">"Suryanshu Wadhel"</span>;
+
+  <span class="c-keyword">private final</span> String role =
+    <span class="c-str">"SDE-1 @ Jio Platforms"</span>;
+
+  <span class="c-keyword">private final</span> int experience = <span class="c-num">2</span>;
+
+  <span class="c-keyword">public</span> List&lt;String&gt; <span class="c-fn">skills</span>() {
+    <span class="c-keyword">return</span> List.of(
+      <span class="c-str">"Java"</span>, <span class="c-str">"Spring Boot"</span>,
+      <span class="c-str">"Kafka"</span>, <span class="c-str">"Kubernetes"</span>,
+      <span class="c-str">"React"</span>, <span class="c-str">"Azure"</span>
+    );
+  }
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text fade-in">
+          <p>
+            I'm a <strong>Backend Software Engineer</strong> with 2+ years of experience designing and shipping
+            scalable distributed systems at Jio Platforms Limited. My work directly impacts millions of users
+            across India's largest telecom network.
+          </p>
+          <p>
+            I specialize in <strong>Java, Spring Boot, and microservices architecture</strong>, with deep hands-on
+            experience in event-driven systems (Kafka, RabbitMQ), cloud-native tooling (Docker, Kubernetes, Azure),
+            and REST API design using OpenAPI specifications.
+          </p>
+          <p>
+            I've led high-impact messaging infrastructure migrations and delivered enterprise-grade backend solutions
+            in Agile environments — while also building responsive front-end components with React.
+          </p>
+          <div class="about-links">
+            <a href="https://linkedin.com/in/suryanshu28" target="_blank" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/suryanshu28" target="_blank" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="about-stats fade-in delay-1">
+          <div class="stat-card">
+            <div class="stat-number counter" data-target="2">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">100M</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Users Impacted</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number counter" data-target="3">0</div>
+            <div class="stat-plus"></div>
+            <div class="stat-label">Major Projects</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number counter" data-target="1">0</div>
+            <div class="stat-plus"></div>
+            <div class="stat-label">IEEE Publication</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I Know</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category fade-in">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5"/></svg>
+          </div>
+          <h3>Languages & Frameworks</h3>
+          <div class="skill-tags">
+            <span>Java (Core & Advanced)</span>
+            <span>Spring Boot</span>
+            <span>Spring MVC</span>
+            <span>ReactJS</span>
+            <span>Node.js</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+          </div>
+        </div>
+
+        <div class="skill-category fade-in delay-1">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5"/></svg>
+          </div>
+          <h3>Distributed Systems</h3>
+          <div class="skill-tags">
+            <span>Apache Kafka</span>
+            <span>RabbitMQ</span>
+            <span>Solace</span>
+            <span>Event-Driven Architecture</span>
+            <span>Microservices</span>
+          </div>
+        </div>
+
+        <div class="skill-category fade-in delay-2">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z"/></svg>
+          </div>
+          <h3>Cloud & DevOps</h3>
+          <div class="skill-tags">
+            <span>Microsoft Azure</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>CI/CD Pipelines</span>
+            <span>Git</span>
+            <span>Maven</span>
+          </div>
+        </div>
+
+        <div class="skill-category fade-in delay-3">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125"/></svg>
+          </div>
+          <h3>API & Database</h3>
+          <div class="skill-tags">
+            <span>REST API Design</span>
+            <span>OpenAPI 3.0 / Swagger</span>
+            <span>MySQL</span>
+            <span>Data Mapping</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Where I've Worked</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Software Development Engineer I</h3>
+                <div class="timeline-company">
+                  <span class="company-name">Jio Platforms Limited</span>
+                  <span class="company-location">Mumbai, India</span>
+                </div>
+              </div>
+              <div class="timeline-date">Dec 2023 – Present</div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Engineered and maintained production-grade microservices within the <strong>Digital API Platform</strong> team, directly serving millions of Jio subscribers across India's largest telecom network.</li>
+              <li>Architected a critical migration of messaging infrastructure from <strong>Solace to Apache Kafka</strong> for the Order Management System, improving throughput, fault tolerance, and event replay capability at scale.</li>
+              <li>Designed and implemented <strong>RESTful APIs</strong> following OpenAPI 3.0 specifications, enhancing API contract compliance, discoverability, and integration velocity across cross-functional distributed teams.</li>
+              <li>Authored complex business logic across multiple microservices — including order eligibility validation, customer state transitions, cease order rules, and visa-expiry processing.</li>
+              <li>Delivered end-to-end <strong>Fiber customer onboarding workflows</strong> with custom business rule engines spanning data validation, service eligibility checks, and lifecycle state management.</li>
+              <li>Developed responsive and reusable front-end components using <strong>React</strong>, improving UX of internal tools and customer-facing applications.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Java</span><span>Spring Boot</span><span>Apache Kafka</span><span>React</span><span>Azure</span><span>Docker</span><span>Kubernetes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I've Built</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card fade-in">
+          <div class="project-number">01</div>
+          <div class="project-body">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25zM6.75 12h.008v.008H6.75V12zm0 3h.008v.008H6.75V15zm0 3h.008v.008H6.75V18z"/></svg>
+            </div>
+            <h3>Product Order Management System</h3>
+            <p class="project-company">Jio Platforms Limited</p>
+            <p class="project-desc">Led full-cycle backend development of an enterprise-wide customer onboarding platform deployed organization-wide at Jio. Designed core business logic for order intake, eligibility validation, and state orchestration managing high-volume transactions across millions of subscribers.</p>
+            <ul class="project-highlights">
+              <li>Implemented Fiber customer onboarding and visa-expiry cease order workflows with multi-step business rule processing</li>
+              <li>Executed zero-downtime <strong>Solace-to-Kafka migration</strong> enabling scalable, durable event streaming</li>
+            </ul>
+            <div class="project-tech">
+              <span>Java</span><span>Spring Boot</span><span>Apache Kafka</span><span>Microservices</span><span>OpenAPI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in delay-1">
+          <div class="project-number">02</div>
+          <div class="project-body">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/></svg>
+            </div>
+            <h3>Customer Order Lifecycle Management</h3>
+            <p class="project-company">Backend API Suite</p>
+            <p class="project-desc">Developed a comprehensive suite of RESTful APIs powering the full customer order lifecycle, with business logic for onboarding workflows, order validation rules, entitlement checks, and multi-step state transitions across distributed microservices.</p>
+            <ul class="project-highlights">
+              <li>Executed <strong>Solace-to-RabbitMQ migration</strong> with custom data mapping and transformation layers</li>
+              <li>Preserved business rule integrity and ensured SLA compliance across all dependent downstream services</li>
+            </ul>
+            <div class="project-tech">
+              <span>Java</span><span>Spring Boot</span><span>RabbitMQ</span><span>REST APIs</span><span>MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in delay-2">
+          <div class="project-number">03</div>
+          <div class="project-body">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/></svg>
+            </div>
+            <h3>Pesticide Recommendation System</h3>
+            <p class="project-company">IEEE Published Research</p>
+            <p class="project-desc">Designed and implemented a deep learning pipeline using <strong>MobileNetV2</strong> for real-time pest recognition from agricultural field images. The system generates targeted pesticide recommendations to optimize crop protection.</p>
+            <ul class="project-highlights">
+              <li>Built end-to-end deep learning pipeline for real-time pest recognition from agricultural images</li>
+              <li>Research <strong>accepted and published by IEEE</strong> — demonstrating academic-grade research quality</li>
+            </ul>
+            <div class="project-tech">
+              <span>MobileNetV2</span><span>Deep Learning</span><span>Python</span><span>IEEE Published</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">My Background</span>
+        <h2 class="section-title">Education & Certifications</h2>
+      </div>
+      <div class="edu-grid">
+
+        <div class="edu-card fade-in">
+          <div class="edu-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"/></svg>
+          </div>
+          <div class="edu-body">
+            <h3>Bachelor of Engineering — Information Technology</h3>
+            <p class="edu-institution">Shah And Kutchhi Engineering College, Mumbai</p>
+            <div class="edu-meta">
+              <span class="edu-year">2023</span>
+              <span class="edu-gpa">GPA: 8.81 / 10</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card fade-in delay-1">
+          <div class="edu-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5"/></svg>
+          </div>
+          <div class="edu-body">
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <p class="edu-institution">K.C. College, Churchgate, Mumbai</p>
+            <div class="edu-meta">
+              <span class="edu-year">2019</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cert-section fade-in delay-2">
+        <h3 class="cert-title">Certifications</h3>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <div class="cert-dot"></div>
+            <p>Master Microservices with Spring Boot and Spring Cloud</p>
+          </div>
+          <div class="cert-card">
+            <div class="cert-dot"></div>
+            <p>Both Java + SpringBoot from Basics to Advanced</p>
+          </div>
+          <div class="cert-card">
+            <div class="cert-dot"></div>
+            <p>Introduction to Databases for Backend Development</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Let's Talk</span>
+        <h2 class="section-title">Get in Touch</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <p class="contact-intro">
+            I'm open to exciting backend engineering roles, distributed systems challenges, and interesting collaborations.
+            Feel free to reach out!
+          </p>
+          <div class="contact-items">
+            <a href="mailto:wadhelsuryanshu@gmail.com" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-value">wadhelsuryanshu@gmail.com</div>
+              </div>
+            </a>
+            <a href="tel:+918452883144" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Phone</div>
+                <div class="contact-item-value">+91 8452883144</div>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/suryanshu28" target="_blank" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">LinkedIn</div>
+                <div class="contact-item-value">linkedin.com/in/suryanshu28</div>
+              </div>
+            </a>
+            <a href="https://github.com/suryanshu28" target="_blank" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">GitHub</div>
+                <div class="contact-item-value">github.com/suryanshu28</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-location fade-in delay-1">
+          <div class="location-card">
+            <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+            <div>
+              <div class="location-city">Mumbai, India</div>
+              <div class="location-pin">400022</div>
+            </div>
+          </div>
+          <div class="availability-badge">
+            <span class="availability-dot"></span>
+            Open to opportunities
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">SW<span class="dot">.</span></div>
+        <p class="footer-text">Designed & built by Suryanshu Wadhel</p>
+        <p class="footer-copy">&copy; 2024 All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
